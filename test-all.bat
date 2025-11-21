@@ -1,0 +1,3 @@
+@echo off
+echo Running All Tests...
+mvn test

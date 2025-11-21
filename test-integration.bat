@@ -1,0 +1,3 @@
+@echo off
+echo Running Integration Tests...
+mvn test -Dtest=EmployeeControllerIntegrationTest

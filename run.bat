@@ -1,0 +1,3 @@
+@echo off
+echo Starting Employee Management Application...
+mvn spring-boot:run -DskipTests

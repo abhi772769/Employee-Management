@@ -1,0 +1,3 @@
+@echo off
+echo Running Repository Tests...
+mvn test -Dtest=DepartmentRepositoryTest,EmployeeRepositoryTest

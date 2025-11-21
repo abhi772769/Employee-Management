@@ -1,0 +1,3 @@
+@echo off
+echo Running Service Tests...
+mvn test -Dtest=EmployeeServiceTest,DepartmentServiceTest,SimpleJUnitTest
